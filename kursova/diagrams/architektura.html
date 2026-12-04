@@ -1,0 +1,50 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><style>
+body{margin:0;background:#fff}svg{display:block}
+text{font-family:"Times New Roman",serif;font-size:26px;fill:#000}
+.t{font-weight:bold}.s{font-size:21px}
+rect{fill:#fff;stroke:#000;stroke-width:2}.g{fill:#f2f2f2}
+line,path{stroke:#000;stroke-width:2;fill:none}
+</style></head><body>
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:#000;stroke:none"/></marker></defs>
+
+<!-- клієнт -->
+<rect class="g" x="20" y="60" width="380" height="780" rx="6"/>
+<text class="t" x="210" y="100" text-anchor="middle">Клієнт (браузер)</text>
+<rect x="50" y="140" width="320" height="110"/><text x="210" y="185" text-anchor="middle">Компонент дошки</text><text class="s" x="210" y="220" text-anchor="middle">board.js: миша, дотик, анімація</text>
+<rect x="50" y="290" width="320" height="110"/><text x="210" y="335" text-anchor="middle">Керування партією</text><text class="s" x="210" y="370" text-anchor="middle">app.js: запис ходів, навігація</text>
+<rect x="50" y="440" width="320" height="110"/><text x="210" y="485" text-anchor="middle">Вкладка аналізу</text><text class="s" x="210" y="520" text-anchor="middle">analysis.js: графік, класи ходів</text>
+<rect x="50" y="590" width="320" height="110"/><text x="210" y="635" text-anchor="middle">Вкладка тренера</text><text class="s" x="210" y="670" text-anchor="middle">coach.js: діалог з моделлю</text>
+<text class="s" x="210" y="760" text-anchor="middle">HTML, CSS, JavaScript</text>
+
+<!-- сервер -->
+<rect class="g" x="520" y="60" width="700" height="780" rx="6"/>
+<text class="t" x="870" y="100" text-anchor="middle">Сервер (Python, Starlette, uvicorn)</text>
+<rect x="560" y="140" width="620" height="90"/><text x="870" y="180" text-anchor="middle">HTTP-інтерфейс main.py</text><text class="s" x="870" y="212" text-anchor="middle">маршрути /api/…, перевірка запитів, потоки</text>
+<rect x="560" y="290" width="290" height="110"/><text x="705" y="335" text-anchor="middle">Стан партії</text><text class="s" x="705" y="370" text-anchor="middle">game.py, openings.py</text>
+<rect x="890" y="290" width="290" height="110"/><text x="1035" y="335" text-anchor="middle">Аналіз ходів</text><text class="s" x="1035" y="370" text-anchor="middle">analysis.py</text>
+<rect x="560" y="460" width="290" height="110"/><text x="705" y="505" text-anchor="middle">Шаховий рушій</text><text class="s" x="705" y="540" text-anchor="middle">engine.py: альфа-бета</text>
+<rect x="890" y="460" width="290" height="110"/><text x="1035" y="505" text-anchor="middle">Модуль LLM</text><text class="s" x="1035" y="540" text-anchor="middle">llm.py: запит, перевірка</text>
+<rect x="560" y="630" width="290" height="110"/><text x="705" y="675" text-anchor="middle">Правила гри</text><text class="s" x="705" y="710" text-anchor="middle">бібліотека python-chess</text>
+<rect x="890" y="630" width="290" height="110"/><text x="1035" y="675" text-anchor="middle">Архів партій</text><text class="s" x="1035" y="710" text-anchor="middle">storage.py, файли PGN</text>
+
+<!-- зовнішні -->
+<rect class="g" x="1340" y="400" width="240" height="210" rx="6"/>
+<text class="t" x="1460" y="445" text-anchor="middle">Сервіс LLM</text>
+<text class="s" x="1460" y="490" text-anchor="middle">OpenAI-сумісний</text><text class="s" x="1460" y="520" text-anchor="middle">API (Gemini,</text><text class="s" x="1460" y="550" text-anchor="middle">OpenAI, Ollama)</text>
+
+<line x1="400" y1="300" x2="556" y2="190" marker-end="url(#a)" marker-start="url(#a)"/>
+<text class="s" x="470" y="215" text-anchor="middle">JSON</text>
+<line x1="760" y1="230" x2="720" y2="286" marker-end="url(#a)"/>
+<line x1="980" y1="230" x2="1020" y2="286" marker-end="url(#a)"/>
+<line x1="705" y1="400" x2="705" y2="456" marker-end="url(#a)"/>
+<line x1="850" y1="345" x2="886" y2="345" marker-end="url(#a)" marker-start="url(#a)"/>
+<line x1="1000" y1="400" x2="760" y2="456" marker-end="url(#a)"/>
+<line x1="890" y1="515" x2="854" y2="515" marker-end="url(#a)"/>
+<line x1="1100" y1="400" x2="1100" y2="456" marker-end="url(#a)"/>
+<path d="M560,345 L540,345 L540,685 L556,685" marker-end="url(#a)"/>
+<line x1="705" y1="570" x2="705" y2="626" marker-end="url(#a)"/>
+<path d="M1180,185 L1205,185 L1205,685 L1184,685" marker-end="url(#a)"/>
+<line x1="1180" y1="515" x2="1336" y2="505" marker-end="url(#a)" marker-start="url(#a)"/>
+<text class="s" x="1258" y="495" text-anchor="middle">HTTPS</text>
+</svg></body></html>

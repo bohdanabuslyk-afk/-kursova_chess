@@ -1,0 +1,37 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><style>
+body{margin:0;background:#fff}svg{display:block}
+text{font-family:"Times New Roman",serif;font-size:25px;fill:#000}
+rect,polygon,ellipse{fill:#fff;stroke:#000;stroke-width:2}
+line,path{stroke:#000;stroke-width:2;fill:none}
+</style></head><body>
+<svg width="1400" height="1340" viewBox="0 0 1400 1340" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" style="fill:#000;stroke:none"/></marker></defs>
+
+<ellipse cx="560" cy="50" rx="150" ry="36"/><text x="560" y="58" text-anchor="middle">Хід моделі</text>
+<line x1="560" y1="86" x2="560" y2="126" marker-end="url(#a)"/>
+<rect x="330" y="130" width="460" height="80"/><text x="560" y="165" text-anchor="middle">Список дозволених ходів</text><text x="560" y="195" text-anchor="middle">(python-chess)</text>
+<line x1="560" y1="210" x2="560" y2="246" marker-end="url(#a)"/>
+<polygon points="560,250 740,320 560,390 380,320"/><text x="560" y="315" text-anchor="middle">Рівень</text><text x="560" y="343" text-anchor="middle">4 або 5?</text>
+<line x1="740" y1="320" x2="896" y2="320" marker-end="url(#a)"/><text x="815" y="305" text-anchor="middle">так</text>
+<rect x="900" y="270" width="440" height="100"/><text x="1120" y="310" text-anchor="middle">Залишити 5 (рівень 4) або 3</text><text x="1120" y="342" text-anchor="middle">(рівень 5) найкращі ходи рушія</text>
+<line x1="560" y1="390" x2="560" y2="446" marker-end="url(#a)"/><text x="530" y="425" text-anchor="end">ні</text>
+<path d="M1120,370 L1120,420 L640,420 L640,446" marker-end="url(#a)"/>
+<rect x="300" y="450" width="520" height="100"/><text x="560" y="490" text-anchor="middle">Запит: FEN, дошка, історія,</text><text x="560" y="522" text-anchor="middle">дозволені ходи, формат JSON</text>
+<line x1="560" y1="550" x2="560" y2="586" marker-end="url(#a)"/>
+<polygon points="560,590 740,660 560,730 380,660"/><text x="560" y="655" text-anchor="middle">Сервіс</text><text x="560" y="683" text-anchor="middle">відповів?</text>
+<line x1="740" y1="660" x2="1016" y2="660" marker-end="url(#a)"/><text x="870" y="645" text-anchor="middle">ні (мережа, ліміт)</text>
+<line x1="560" y1="730" x2="560" y2="786" marker-end="url(#a)"/><text x="585" y="765">так</text>
+<polygon points="560,790 760,870 560,950 360,870"/><text x="560" y="860" text-anchor="middle">JSON і хід</text><text x="560" y="890" text-anchor="middle">дозволений?</text>
+<line x1="560" y1="950" x2="560" y2="1006" marker-end="url(#a)"/><text x="585" y="990">так</text>
+<rect x="380" y="1010" width="360" height="80"/><text x="560" y="1058" text-anchor="middle">Зробити хід на дошці</text>
+<line x1="360" y1="870" x2="200" y2="870"/><text x="280" y="855" text-anchor="middle">ні</text>
+<line x1="200" y1="870" x2="200" y2="906" marker-end="url(#a)"/>
+<polygon points="200,910 330,970 200,1030 70,970"/><text x="200" y="965" text-anchor="middle">Спроб</text><text x="200" y="993" text-anchor="middle">менше 3?</text>
+<path d="M200,910 L200,880" style="stroke:none"/>
+<path d="M70,970 L30,970 L30,500 L296,500" marker-end="url(#a)"/><text x="135" y="490" text-anchor="middle">так: повідомити</text><text x="135" y="520" text-anchor="middle">причину</text>
+<path d="M200,1030 L200,1300 L1300,1300 L1300,746" marker-end="url(#a)"/><text x="225" y="1080">ні</text>
+<rect x="1020" y="620" width="340" height="120"/><text x="1190" y="660" text-anchor="middle">Хід робить рушій,</text><text x="1190" y="692" text-anchor="middle">гравець бачить</text><text x="1190" y="724" text-anchor="middle">повідомлення</text>
+<path d="M1100,740 L1100,1225 L764,1225" marker-end="url(#a)"/>
+<line x1="560" y1="1090" x2="560" y2="1186" marker-end="url(#a)"/>
+<ellipse cx="560" cy="1225" rx="200" ry="36"/><text x="560" y="1233" text-anchor="middle">Запис у журнал</text>
+</svg></body></html>
